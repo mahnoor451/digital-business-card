@@ -1,7 +1,6 @@
-import Header from "../Components/Header";
-import Main from "../Components/Main";
-import Footer from "../Components/Footer";
-// import Page from "./Page.jsx";
+import Header from "../Components/header.jsx";
+import Main from "../Components/main.jsx";
+import Footer from "../Components/footer.jsx";
 
 export default function App() {
   return (
